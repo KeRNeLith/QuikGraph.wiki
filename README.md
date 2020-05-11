@@ -8,3 +8,7 @@
     * [BidirectionalGraph](BidirectionalGraph)
     * [BidirectionalMatrixGraph](BidirectionalMatrixGraph)
     * [UndirectedGraph](UndirectedGraph)
+  * Immutable Graphs
+    * [ArrayAdjacencyGraph](ArrayAdjacencyGraph)
+    * [ArrayBidirectionalGraph](ArrayBidirectionalGraph)
+    * [CompressedSparseRowGraph](CompressedSparseRowGraph)
