@@ -22,3 +22,4 @@
   * Adapters
     * [BidirectionalGraphAdapter](BidirectionalGraphAdapter)
     * [UndirectedBidirectionalGraph](UndirectedBidirectionalGraph)
+  * [Edges](Edges)
