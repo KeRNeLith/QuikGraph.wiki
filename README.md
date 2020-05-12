@@ -28,5 +28,9 @@
     * [BidirectionalGraphAdapter](BidirectionalGraphAdapter)
     * [UndirectedBidirectionalGraph](UndirectedBidirectionalGraph)
   * [Edges](Edges)
+* [Using Quikgraph](Using-Quikgraph)
+  * [Creating Graphs](Creating-Graphs)
+  * [Walking Graphs](Walking-Graphs)
+  * [Mutating Graphs](Mutating-Graphs)
 
 * [Developer Manual](Developer-Manual)
