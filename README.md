@@ -40,5 +40,8 @@
   * [.NET Serialization](.NET-Serialization)
   * [GraphML Serialization](GraphML-Serialization)
   * [Xml Serialization](Xml-Serialization)
+* [Visualization](Visualization)
+  * [Visualization Using GraphShape](Visualization-Using-GraphShape)
+
 
 * [Developer Manual](Developer-Manual)
