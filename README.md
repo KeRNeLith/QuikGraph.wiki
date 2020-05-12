@@ -2,7 +2,12 @@
 
 * [Overview](Overview)
 * [Graph Theory Reminder](Graph-Theory-Reminder)
-* Representations
+* Concepts
+  * [Graph Concepts](Graph-Concepts)
+    * [Traversal Concepts](Traversal-Concepts)
+    * [Mutation Concepts](Mutation-Concepts)
+  * [Algorithm Concepts](Algorithm-Concepts)
+  * [Observer Concepts](Observer-Concepts)
 * [Representations](Representations)
   * Mutable Graphs
     * [AdjacencyGraph](AdjacencyGraph)
