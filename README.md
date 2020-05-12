@@ -32,5 +32,9 @@
   * [Creating Graphs](Creating-Graphs)
   * [Walking Graphs](Walking-Graphs)
   * [Mutating Graphs](Mutating-Graphs)
+* [Serialization](Serialization)
+  * [.NET Serialization](.NET-Serialization)
+  * [GraphML Serialization](GraphML-Serialization)
+  * [Xml Serialization](Xml-Serialization)
 
 * [Developer Manual](Developer-Manual)
