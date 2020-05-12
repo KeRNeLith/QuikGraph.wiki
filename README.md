@@ -36,6 +36,17 @@
   * [Depth First Search Example](Depth-First-Search-Example)
   * [Dijkstra Shortest Distance Example](Dijkstra-Shortest-Distance-Example)
   * [Problems And Algorithms](Problems-And-Algorithms)
+    * [Topological Sort](Topological-Sort)
+    * [Strongly Connected Components](Strongly-Connected-Components)
+    * [Incremental Connected Components](Incremental-Connected-Components)
+    * [Shortest Path](Shortest-Path): Dijkstra, A-star, etc...
+      * [Floyd Warshall All Path Shortest Path](Floyd-Warshall-All-Path-Shortest-Path)
+    * [Ranked Shortest Path](Ranked-Shortest-Path) (also known as k-shortest path)
+    * [Maximum Bipartite Matching](Maximum-Bipartite-Matching)
+    * [Maximum Flow](Maximum-Flow)
+    * [Minimum Spanning Tree](Minimum-Spanning-Tree) Prim's and Kruskal's algorithms.
+    * [Tarjan Offline Least Common Ancestor](Tarjan-Offline-Least-Common-Ancestor)
+    * [Condensation Graph](Condensation-Graph)
 * [Serialization](Serialization)
   * [.NET Serialization](.NET-Serialization)
   * [GraphML Serialization](GraphML-Serialization)
