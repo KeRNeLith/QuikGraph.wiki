@@ -28,6 +28,10 @@ QuikGraph is available on [NuGet](https://www.nuget.org) in several modules.
 
     PM> Install-Package QuikGraph.Serialization
 
+[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.svg)](https://www.nuget.org/packages/QuikGraph.Graphviz) [QuikGraph.Graphviz](https://www.nuget.org/packages/QuikGraph.Graphviz)
+
+    PM> Install-Package QuikGraph.Graphviz
+
 ## Where to go next
 
 * [Table of Contents](README)
