@@ -47,6 +47,8 @@
     * [Minimum Spanning Tree](Minimum-Spanning-Tree) Prim's and Kruskal's algorithms.
     * [Tarjan Offline Least Common Ancestor](Tarjan-Offline-Least-Common-Ancestor)
     * [Condensation Graph](Condensation-Graph)
+* [Specialized Graphs](Specialized-Graphs)
+  * [DataSetGraph](DataSetGraph)
 * [Serialization](Serialization)
   * [.NET Serialization](.NET-Serialization)
   * [GraphML Serialization](GraphML-Serialization)

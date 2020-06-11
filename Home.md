@@ -16,6 +16,22 @@ QuikGraph supports a wide range of targets for maximal compatibility.
 
 Supports Source Link
 
+## A simple example
+
+This example takes a `DataSet`, builds the graph of tables and constraints from the schema and computes the table topological sort.
+This can be useful to figure order to populate a database.
+
+```csharp
+var dataSet = new DataSet();             // Get your data set
+DataSetGraph graph = dataSet.ToGraph();  // Wraps the dataset into a DataSetGraph
+foreach(DataTable table in graph.TopologicalSort()) // Applies a topological sort to the data set graph
+{
+    Console.WriteLine(table.TableName); // In which order should we delete the tables?
+}
+```
+
+See also [DataSetGraph](DataSetGraph).
+
 ## Packages
 
 QuikGraph is available on [NuGet](https://www.nuget.org) in several modules.
@@ -31,6 +47,10 @@ QuikGraph is available on [NuGet](https://www.nuget.org) in several modules.
 [![Nuget Status](https://img.shields.io/nuget/v/quikgraph.graphviz.svg)](https://www.nuget.org/packages/QuikGraph.Graphviz) [QuikGraph.Graphviz](https://www.nuget.org/packages/QuikGraph.Graphviz)
 
     PM> Install-Package QuikGraph.Graphviz
+
+[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.data.svg)](https://www.nuget.org/packages/QuikGraph.Data) [QuikGraph.Data](https://www.nuget.org/packages/QuikGraph.Data)
+
+    PM> Install-Package QuikGraph.Data
 
 ## Where to go next
 
