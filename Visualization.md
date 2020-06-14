@@ -4,3 +4,4 @@ QuikGraph itself does **not** provide graph layout or visualization algorithms. 
 
 * [GraphShape](Visualization-using-GraphShape) (a reworked version of Graph#)
 * [Graphviz](Visualization-using-Graphviz)
+* [MSAGL](Visualization-using-MSAGL)

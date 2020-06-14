@@ -52,6 +52,10 @@ QuikGraph is available on [NuGet](https://www.nuget.org) in several modules.
 
     PM> Install-Package QuikGraph.Data
 
+[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.msagl.svg)](https://www.nuget.org/packages/QuikGraph.MSAGL) [QuikGraph.MSAGL](https://www.nuget.org/packages/QuikGraph.MSAGL)
+
+    PM> Install-Package QuikGraph.MSAGL
+
 ## Where to go next
 
 * [Table of Contents](README)

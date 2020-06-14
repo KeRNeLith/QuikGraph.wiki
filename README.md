@@ -56,6 +56,7 @@
 * [Visualization](Visualization)
   * [Visualization Using GraphShape](Visualization-Using-GraphShape)
   * [Visualization Using Graphviz](Visualization-Using-Graphviz)
+  * [Visualization Using MSAGL](Visualization-Using-MSAGL)
 
 
 * [Developer Manual](Developer-Manual)
