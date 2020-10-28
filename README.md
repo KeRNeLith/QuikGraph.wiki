@@ -9,6 +9,7 @@
   * [Algorithm Concepts](Algorithm-Concepts)
   * [Observer Concepts](Observer-Concepts)
 * [Representations](Representations)
+  * [Edges](Edges)
   * Mutable Graphs
     * [AdjacencyGraph](AdjacencyGraph)
     * [BidirectionalGraph](BidirectionalGraph)
@@ -27,7 +28,6 @@
   * Adapters
     * [BidirectionalGraphAdapter](BidirectionalGraphAdapter)
     * [UndirectedBidirectionalGraph](UndirectedBidirectionalGraph)
-  * [Edges](Edges)
 * [Using Quikgraph](Using-Quikgraph)
   * [Creating Graphs](Creating-Graphs)
   * [Walking Graphs](Walking-Graphs)

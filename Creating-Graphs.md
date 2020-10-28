@@ -51,13 +51,15 @@ graph.AddVertex(vertex2);
 
 ## Adding edges
 
-The edges `(vertex1, vertex2)` and `(vertex2, vertex1)` are created and added to the graph.
+Adds an edge to the graph. Note that vertices `vertex1` and `vertex2` are already added to the graph beforehand.
 
 ```csharp
 var edge1 = new TaggedEdge<int, string>(vertex1, vertex2, "hello");
 
 graph.AddEdge(edge1); 
 ```
+
+For more details about QuikGraph built-in edge objects you can consult the [Edges](Edges) page.
 
 ## Adding edges (and vertices)
 

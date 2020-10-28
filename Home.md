@@ -16,6 +16,8 @@ QuikGraph supports a wide range of targets for maximal compatibility.
 
 Supports Source Link
 
+**[Getting started with QuikGraph](README)**
+
 ## A simple example
 
 This example takes a `DataSet`, builds the graph of tables and constraints from the schema and computes the table topological sort.

@@ -94,3 +94,34 @@ using (observer.Attach(dfs)) // Attach/detach to DFS events
 
 // observer.VerticesPredecessors is a IDictionary<TVertex, TEdge> that links vertices to their parent edges
 ```
+
+# **Filtered** Depth First Search Example
+
+When going through all the tree is undesired, QuikGraph allows to use `outEdgesFilter` function to avoid going in undesirable areas of the graph.
+The following example shows how to filter edges of a currently visited vertex.
+
+```csharp
+var graph = new AdjacencyGraph<TVertex, Edge<TVertex>>();
+
+// Setup your graph the way you want
+
+IEnumerable<Edge<TVertex>> Filter(IEnumerable<Edge<TVertex>> edges)
+{
+    // Your filtering algorithm here
+    // Ex: edges.Where(e => ...)
+    // Or
+    // if (...)
+    // {
+    //     yield ...;
+    // }
+}
+
+// Create algorithm
+var dfs = new DepthFirstSearchAlgorithm<TVertex, Edge<TVertex>>(
+    null,
+    graph,
+    new Dictionary<TVertex, GraphColor>(),
+    Filter);    // <=
+// Do the search
+dfs.Compute();
+```

@@ -1,16 +1,16 @@
-# Edges
+# Edges (directed edge)
 
 While a vertex could be any type with QuikGraph, the edge type must implement `IEdge<TVertex>` (and comply to it's contract). QuikGraph comes with various default implementations:
 
 * Classes
-  * `Edge<TVertex>`, an vanilla implementation,
+  * `Edge<TVertex>`, a vanilla implementation,
   * `EquatableEdge<TVertex>`, implements `IEquatable<EquatableEdge<TVertex>>`,
   * `TaggedEdge<TVertex, TTag>`, holds a tag,
   * `TaggedEquatableEdge<TVertex, TTag>`, equitable and holds a tag,
 * Structures
   * `SEdge<TVertex>`, an immutable edge,
   * `SEquatableEdge<TVertex>`, implements `IEquatable<SEquatableEdge<TVertex>>`,
-  * `STaggedEdge<TVertex, TTag>`, holds a tag
+  * `STaggedEdge<TVertex, TTag>`, holds a tag,
   * `STaggedEquatableEdge<TVertex, TTag>`, equitable and holds a tag,
   * `SReversedEdge<TVertex, TEdge>`, an struct reversing an edge,
 
