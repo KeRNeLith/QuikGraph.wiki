@@ -13,6 +13,7 @@ QuikGraph supports a wide range of targets for maximal compatibility.
 - .NET Standard 1.3+
 - .NET Core 1.0+
 - .NET Framework 3.5+
+- Works under [Unity 3D](Unity3D-Integration)
 
 Supports Source Link
 

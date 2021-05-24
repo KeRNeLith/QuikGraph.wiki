@@ -57,6 +57,7 @@
   * [Visualization Using GraphShape](Visualization-Using-GraphShape)
   * [Visualization Using Graphviz](Visualization-Using-Graphviz)
   * [Visualization Using MSAGL](Visualization-Using-MSAGL)
-
+* Integrations
+  * [Unity 3D](Unity3D-Integration)
 
 * [Developer Manual](Developer-Manual)
