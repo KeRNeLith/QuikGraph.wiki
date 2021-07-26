@@ -4,7 +4,7 @@ QuikGraph supports loading and saving graphs to and from Xml. The implementation
 
 ## Serializing graphs
 
-To serialize a graph, call the `SerializeToXml` extension methods with an `XmlWriter` instance and delegates that can map vertices and edges to an identifier string. The serialization method also supports custom delegate to write additional information per vertex, edge
+To serialize a graph, call the `SerializeToXml` extension methods with an `XmlWriter` instance and delegates that can map vertices and edges to an identifier string. The serialization method also supports custom delegate to write additional information per vertex, edge.
 
 ```csharp
 class MyVertex
@@ -20,10 +20,10 @@ class MyEdge : IEdge<MyVertex>
 
 var graph = new AdjacencyGraph<MyVertex, MyEdge>();
 ...
-using (var xwriter = XmlWriter.Create(...))
+using (var writer = XmlWriter.Create(...))
 {
     graph.SerializeToXml(
-        xwriter,
+        writer,
         v => v.ID, // Let's use ID as the vertex ID
         AlgorithmExtensions.GetEdgeIdentity(graph), // Let QuikGraph give an id to edges
         "graph", "myvertex", "myedge", "" // names of the graph, vertex, edge, node xml tags and the namespace uri
@@ -33,7 +33,22 @@ using (var xwriter = XmlWriter.Create(...))
 
 ## Deserializing graphs
 
-To deserialize a graph, create the graph instance and call the `DeserializeFromXml`.
+To deserialize a graph, call the `DeserializeFromXml` extension methods with an `XmlReader` or an `IXPathNavigable` instance. The result of the method will be the deserialized graph instance.
+
+```csharp
+using (var reader = XmlReader.Create(...))
+{
+    AdjacencyGraph<string, Edge<string>> graph = reader.DeserializeFromXml(
+        "graph", "myvertex", "myedge", "", // names of the graph, vertex, edge, node xml tags and the namespace uri
+        _ => new AdjacencyGraph<string, Edge<string>>(),
+        r => r.GetAttribute("id"),
+        r => new Edge<string>(
+            r.GetAttribute("source") ?? throw new ArgumentException("Must have source attribute"),
+            r.GetAttribute("target") ?? throw new ArgumentException("Must have target attribute")));
+
+    ...
+}
+```
 
 ## Serializing Custom Fields
 
