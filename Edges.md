@@ -4,27 +4,31 @@ While a vertex could be any type with QuikGraph, the edge type must implement `I
 
 * Classes
   * `Edge<TVertex>`, a vanilla implementation,
-  * `EquatableEdge<TVertex>`, implements `IEquatable<EquatableEdge<TVertex>>`,
-  * `TaggedEdge<TVertex, TTag>`, holds a tag,
-  * `TaggedEquatableEdge<TVertex, TTag>`, equitable and holds a tag,
+  * `EquatableEdge<TVertex>`, implements `IEquatable<EquatableEdge<TVertex>>` on `Source` and `Target`,
+  * `TaggedEdge<TVertex, TTag>`, it's an `Edge<TVertex>` that also holds an additional tag information,
+  * `EquatableTaggedEdge<TVertex, TTag>`, it's an `EquatableEdge<TVertex>` that also holds an additional tag information,
 * Structures
   * `SEdge<TVertex>`, an immutable edge,
-  * `SEquatableEdge<TVertex>`, implements `IEquatable<SEquatableEdge<TVertex>>`,
-  * `STaggedEdge<TVertex, TTag>`, holds a tag,
-  * `STaggedEquatableEdge<TVertex, TTag>`, equitable and holds a tag,
-  * `SReversedEdge<TVertex, TEdge>`, an struct reversing an edge,
+  * `SEquatableEdge<TVertex>`, implements `IEquatable<SEquatableEdge<TVertex>>` on `Source` and `Target`,
+  * `STaggedEdge<TVertex, TTag>`, edge that also holds an additional tag information,
+  * `SEquatableTaggedEdge<TVertex, TTag>`, equatable edge that also holds an additional tag information,
+  * `SReversedEdge<TVertex, TEdge>`, implementation that is reversing an edge `Source` and `Target`,
 
 The `struct` based edge will provide better performance and should be used when you do not plan to use custom edges.
-Of course, you can always implement your own version `IEdge<TVertex>`. Tagged edges also implement `ITagged<TTag>`.
 
-## Undirected edges
+Tagged edges implement `ITagged<TTag>`, a tag is basically an additional information put on an edge and can represent anything (for example a cost associated to the edge, etc).
 
-In undirected graphs, the order of the source or target vertices should not matter. In order to improve efficiency, edges that implement the `IUndirectedEdge<TVertex>` interface must sort the vertices so that `Source <= Target` (with respect to the default Comparer).
+Of course, you can always implement your **own** version `IEdge<TVertex>` that will better fit your needs.
+
+
+# Undirected edges
+
+In undirected graphs, the order of the source or target vertices should not matter. In order to improve efficiency, edges that implement the `IUndirectedEdge<TVertex>` interface must sort the vertices so that `Source <= Target` (with respect to the default [Comparer](https://docs.microsoft.com/en-US/dotnet/api/system.collections.generic.comparer-1.default)).
 This provides some performance gains in various data structures and algorithms.
 
 * Classes
   * `UndirectedEdge<TVertex>`, an vanilla implementation,
-  * `TaggedUndirectedEdge<TVertex, TTag>`, holds a tag,
+  * `TaggedUndirectedEdge<TVertex, TTag>`, it's an `UndirectedEdge<TVertex>` that also holds an additional tag information,
 * Structures
   * `SUndirectedEdge<TVertex>`, an immutable edge,
-  * `SUndirectedTaggedEdge<TVertex, TTag>`, holds a tag
+  * `STaggedUndirectedEdge<TVertex, TTag>`, undirected edge that also holds an additional tag information
